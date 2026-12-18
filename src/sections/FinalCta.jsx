@@ -24,6 +24,11 @@ export default function FinalCta({ isHome = false }) {
                 Read the FAQ
               </Link>
             )}
+            {isHome && (
+              <a className="btn btn--ghost-ink btn--lg" href="https://vectorai360.com/">
+                Join Now
+              </a>
+            )}
           </div>
           <div className="final-cta__trust" data-reveal>
             <Icon name="lock" size={14} />

@@ -207,8 +207,9 @@ export default function RegistrationForm({ idPrefix = 'reg', title, subtitle }) 
           email: fields.email,
           phone,
           offerName: OFFER_NAME,
-          // The page the form was submitted from (home, sign-up, contact...)
-          offerWebsite: window.location.href,
+          custom1: window.location.origin + '/',
+          custom2: window.location.href,
+          custom3: 'a',
         }),
       })
       if (!res.ok) throw new Error(`Request failed (${res.status})`)
